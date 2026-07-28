@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- RECISURBAHIA-DEMO-20260728 -->
+<meta charset="utf-8">
+<meta name="campaign-marker" content="RECISURBAHIA-DEMO-20260728">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reciclajes del Sur Bahía · Gestión de residuos metálicos en Chiclana (Cádiz)</title>
+<meta name="description" content="Gestor de residuos autorizado GRU-350 en Chiclana de la Frontera. Reciclaje y recuperación de metales, planta de transferencia R-13, recogida de residuos metálicos en Cádiz y toda España.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bosque:#123B26; --verde:#1E6B3C; --verde-2:#175732; --oxido:#B4551F; --laton:#D9A441;
+ --espuma:#F3EFE4; --espuma-2:#EAE4D2; --grafito:#20241F; --niebla:#6B7A6E;
+ --ff-d:'Sora',sans-serif; --ff-b:'Manrope',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);color:var(--grafito);background:var(--espuma);line-height:1.6;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--ff-d);line-height:1.12;font-weight:700}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.kicker{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--ff-d);font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.kicker::before{content:"";width:26px;height:3px;background:var(--oxido);border-radius:2px}
+.btn{display:inline-block;font-family:var(--ff-d);font-weight:700;font-size:.95rem;padding:.85rem 1.6rem;border-radius:8px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-ox{background:var(--oxido);color:#fff;box-shadow:0 6px 18px rgba(180,85,31,.35)}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-verde{background:var(--verde);color:#fff;box-shadow:0 6px 18px rgba(30,107,60,.3)}
+
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:50;background:var(--bosque);border-bottom:1px solid rgba(217,164,65,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.brand img{width:52px;height:52px;object-fit:contain;background:#fff;border-radius:8px;padding:3px}
+.brand b{font-family:var(--ff-d);color:#fff;font-size:1.02rem;font-weight:700;line-height:1.15;display:block}
+.brand small{color:var(--laton);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.menu{display:flex;gap:1.6rem;align-items:center}
+.menu a{color:#DCE7DD;text-decoration:none;font-weight:600;font-size:.92rem}
+.menu a:hover{color:var(--laton)}
+.menu .btn{padding:.6rem 1.2rem}
+.burger{display:none;background:none;border:2px solid rgba(255,255,255,.4);border-radius:8px;color:#fff;font-size:1.15rem;padding:.35rem .7rem;cursor:pointer}
+
+/* ===== Hero asimétrico ===== */
+.hero{display:grid;grid-template-columns:46% 54%;min-height:88vh;background:var(--bosque)}
+.hero-panel{padding:4.2rem 3.2rem 5.2rem;display:flex;flex-direction:column;justify-content:center;gap:1.35rem;color:#fff;position:relative}
+.hero-panel .kicker{color:var(--laton)}
+.hero-panel h1{font-size:clamp(2rem,3.6vw,3.3rem);font-weight:800}
+.hero-panel h1 em{font-style:normal;color:var(--laton)}
+.hero-panel p.lead{font-size:1.06rem;color:#CFE0D2;max-width:46ch;font-weight:500}
+.chip-gru{display:inline-flex;align-items:center;gap:.6rem;background:rgba(217,164,65,.14);border:1px solid rgba(217,164,65,.55);color:var(--laton);font-family:var(--ff-d);font-weight:700;font-size:.85rem;padding:.5rem 1rem;border-radius:999px;max-width:100%;flex-wrap:wrap}
+.hero-panel,.hero-photo,.hero-strip{min-width:0}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.4rem}
+.hero-photo{position:relative;min-height:420px}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bosque) 0%,rgba(18,59,38,.25) 22%,rgba(18,59,38,0) 45%)}
+.hero-strip{grid-column:1/-1;background:var(--verde);color:#fff}
+.hero-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px}
+.strip-cell{padding:1.05rem 1.2rem;background:var(--verde);display:flex;flex-direction:column;gap:.15rem}
+.strip-cell b{font-family:var(--ff-d);font-size:.98rem;color:var(--laton)}
+.strip-cell span{font-size:.85rem;color:#D9E8DC}
+
+/* ===== Banda de datos ===== */
+.databand{background:var(--grafito);color:#fff;padding:2.6rem 0}
+.databand .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.data b{display:block;font-family:var(--ff-d);font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800;color:var(--laton)}
+.data span{font-size:.88rem;color:#C7CFC6;font-weight:600}
+.data{border-left:3px solid var(--oxido);padding-left:1rem}
+
+/* ===== Proceso (signature) ===== */
+.proceso{background:var(--espuma);padding:4.2rem 0 4.6rem}
+.proceso h2{font-size:clamp(1.6rem,2.6vw,2.3rem);color:var(--bosque);margin:.5rem 0 .6rem}
+.proceso .sub{max-width:62ch;color:#4a5347;font-weight:500;margin-bottom:2.4rem}
+.ruta{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:paso;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(18,59,38,.14)}
+.paso{background:var(--bosque);color:#fff;padding:1.9rem 1.5rem 1.7rem;position:relative;counter-increment:paso}
+.paso:nth-child(2){background:var(--verde-2)}
+.paso:nth-child(3){background:var(--verde)}
+.paso:nth-child(4){background:var(--oxido)}
+.paso::before{content:"0" counter(paso);font-family:var(--ff-d);font-weight:800;font-size:2.1rem;color:var(--laton);display:block;margin-bottom:.5rem}
+.paso h3{font-size:1.02rem;margin-bottom:.45rem}
+.paso p{font-size:.86rem;color:rgba(255,255,255,.85)}
+.paso:not(:last-child)::after{content:"→";position:absolute;right:.7rem;top:1.4rem;font-size:1.3rem;color:var(--laton);font-weight:800}
+.metales{margin-top:2.2rem;background:var(--bosque);border-radius:14px;padding:1.6rem 1.8rem;display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+.metales b{color:#fff;font-family:var(--ff-d);font-size:.95rem;margin-right:.6rem}
+.metal-chip{background:rgba(217,164,65,.15);border:1px solid rgba(217,164,65,.5);color:var(--laton);font-weight:700;font-size:.85rem;padding:.35rem .95rem;border-radius:999px}
+
+/* ===== Servicios ===== */
+.servicios{background:var(--espuma-2);padding:4.2rem 0}
+.servicios h2{font-size:clamp(1.6rem,2.6vw,2.3rem);color:var(--bosque);margin:.5rem 0 2.2rem}
+.grid-serv{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.serv{background:#fff;border-top:5px solid var(--verde);border-radius:0 0 12px 12px;padding:1.7rem 1.5rem;box-shadow:0 6px 20px rgba(32,36,31,.08)}
+.serv h3{color:var(--bosque);font-size:1.06rem;margin-bottom:.55rem}
+.serv p{font-size:.9rem;color:#4a5347}
+.serv .tag{display:inline-block;margin-top:.85rem;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--oxido)}
+
+/* ===== Planta / empresa ===== */
+.planta{background:var(--bosque);color:#fff;padding:4.2rem 0}
+.planta-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.planta h2{font-size:clamp(1.6rem,2.6vw,2.3rem);margin:.5rem 0 1rem}
+.planta .kicker{color:var(--laton)}
+.planta p{color:#CFE0D2;font-size:.97rem;margin-bottom:.9rem}
+.planta ul{list-style:none;margin:1.1rem 0 0;display:grid;gap:.55rem}
+.planta li{padding-left:1.5rem;position:relative;font-size:.93rem;color:#E3EDE4;font-weight:600}
+.planta li::before{content:"◆";position:absolute;left:0;color:var(--laton);font-size:.7rem;top:.3rem}
+.planta-fotos{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.planta-fotos figure{border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.planta-fotos img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.planta-fotos figure:first-child{grid-column:1/-1}
+.planta-fotos figcaption{background:var(--grafito);color:var(--laton);font-size:.78rem;font-weight:700;padding:.5rem .9rem;letter-spacing:.05em;text-transform:uppercase}
+
+/* ===== Contacto ===== */
+.contacto{background:var(--espuma);padding:4.2rem 0 4.6rem}
+.contacto-card{background:#fff;border-radius:16px;box-shadow:0 14px 40px rgba(18,59,38,.13);display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden}
+.contacto-info{padding:2.6rem 2.4rem}
+.contacto-info h2{color:var(--bosque);font-size:clamp(1.5rem,2.4vw,2.1rem);margin:.5rem 0 1.2rem}
+.c-line{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:1rem;font-size:.95rem}
+.c-line b{color:var(--bosque);font-family:var(--ff-d);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;min-width:88px;padding-top:.15rem}
+.c-line a{color:var(--oxido);font-weight:800;text-decoration:none}
+.c-line a:hover{text-decoration:underline}
+.contacto-cta{margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.contacto-side{background:var(--verde);color:#fff;padding:2.6rem 2.2rem;display:flex;flex-direction:column;justify-content:center;gap:1rem}
+.contacto-side h3{font-size:1.25rem;color:var(--laton)}
+.horario{display:grid;gap:.45rem;font-size:.93rem}
+.horario div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed rgba(255,255,255,.3);padding-bottom:.4rem}
+.horario b{font-family:var(--ff-d)}
+footer{background:var(--grafito);color:#9aa89c;padding:1.6rem 0;font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+footer b{color:#DCE7DD}
+
+@media (max-width:980px){
+ .hero{grid-template-columns:1fr}
+ .hero-photo{min-height:340px;order:-1}
+ .hero-photo img{position:relative;height:340px}
+ .hero-photo::after{background:linear-gradient(180deg,rgba(18,59,38,0) 55%,var(--bosque) 100%)}
+ .hero-panel{padding:2.6rem 6% 3rem}
+ .hero-strip .wrap{grid-template-columns:1fr 1fr}
+ .databand .wrap{grid-template-columns:1fr 1fr}
+ .ruta{grid-template-columns:1fr 1fr}
+ .paso:not(:last-child)::after{display:none}
+ .grid-serv{grid-template-columns:1fr 1fr}
+ .planta-grid{grid-template-columns:1fr}
+ .contacto-card{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+ .menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bosque);flex-direction:column;align-items:flex-start;padding:1.2rem 6%;gap:1rem;border-top:1px solid rgba(217,164,65,.25)}
+ .menu.open{display:flex}
+ .burger{display:block}
+}
+@media (max-width:560px){
+ .ruta{grid-template-columns:1fr}
+ .grid-serv{grid-template-columns:1fr}
+ .hero-strip .wrap{grid-template-columns:1fr}
+ .databand .wrap{grid-template-columns:1fr}
+ .planta-fotos{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#inicio" aria-label="Reciclajes del Sur Bahía">
+   <img src="assets/logo-recisurbahia.jpg" alt="Logotipo de Reciclajes del Sur Bahía S.L.">
+   <span><b>Reciclajes del Sur Bahía</b><small>Gestor autorizado GRU-350</small></span>
+  </a>
+  <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">☰</button>
+  <nav class="menu" id="menu">
+   <a href="#proceso">Proceso</a>
+   <a href="#servicios">Servicios</a>
+   <a href="#planta">La planta</a>
+   <a href="#contacto">Contacto</a>
+   <a class="btn btn-ox" href="tel:+34956406200">956 40 62 00</a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+
+<!-- HERO asimétrico -->
+<section class="hero">
+ <div class="hero-panel">
+  <span class="kicker">Chiclana de la Frontera · Cádiz</span>
+  <h1>Tu chatarra y tus residuos metálicos, <em>convertidos en recurso</em></h1>
+  <span class="chip-gru">Gestor de residuos autorizado · Junta de Andalucía n.º GRU-350</span>
+  <p class="lead">Reciclajes del Sur Bahía S.L. recibe, clasifica y almacena residuos metálicos no peligrosos en su planta de transferencia del Polígono Pelagatos hasta su envío al gestor final para reciclaje y valorización. Servicio integral para empresas, talleres e industrias de Cádiz y toda España.</p>
+  <div class="hero-ctas">
+   <a class="btn btn-ox" href="tel:+34956406200">Llamar: 956 40 62 00</a>
+   <a class="btn btn-ghost" href="mailto:info@recisurbahia.com">Pedir recogida</a>
+  </div>
+ </div>
+ <div class="hero-photo">
+  <img src="assets/hero-planta-reciclaje.jpg" alt="Planta de gestión y clasificación de residuos metálicos de Reciclajes del Sur Bahía en Chiclana" data-photo-asset="true" data-photo-role="hero">
+ </div>
+ <div class="hero-strip">
+  <div class="wrap">
+   <div class="strip-cell"><b>Dirección</b><span>Pol. Ind. Pelagatos, C/ Progreso, 8-B · Chiclana</span></div>
+   <div class="strip-cell"><b>Teléfonos</b><span>956 40 62 00 · 600 44 06 49</span></div>
+   <div class="strip-cell"><b>Horario</b><span>L–V 08:00–14:00 y 15:30–19:00 · S 08:00–14:00</span></div>
+   <div class="strip-cell"><b>Ámbito</b><span>Provincia de Cádiz y toda España</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- Banda de datos -->
+<section class="databand">
+ <div class="wrap">
+  <div class="data"><b>GRU-350</b><span>Autorización de gestor de residuos de la Junta de Andalucía</span></div>
+  <div class="data"><b>2004</b><span>Año de constitución en Chiclana de la Frontera</span></div>
+  <div class="data"><b>R-13</b><span>Planta de transferencia: almacenamiento hasta gestor final</span></div>
+  <div class="data"><b>+19</b><span>Años de experiencia en reciclaje de metales</span></div>
+ </div>
+</section>
+
+<!-- PROCESO: signature «La ruta del metal» -->
+<section class="proceso" id="proceso">
+ <div class="wrap">
+  <span class="kicker" style="color:var(--oxido)">La ruta del metal</span>
+  <h2>De tu puerta al gestor final: cuatro pasos, cero improvisación</h2>
+  <p class="sub">Como gestores autorizados, cada residuo que entra en nuestra planta sigue un recorrido controlado y documentado. Sin sorpresas legales para tu empresa y con el pago ajustado al material entregado.</p>
+  <div class="ruta">
+   <div class="paso"><h3>Recepción y pesaje</h3><p>Recibimos el residuo metálico en planta o lo recogemos con camiones y grúas pulpo propias.</p></div>
+   <div class="paso"><h3>Clasificación por metales</h3><p>Separamos aluminio, cobre, latón, bronce, plomo, inoxidables y hierros para valorar cada material.</p></div>
+   <div class="paso"><h3>Almacenamiento R-13</h3><p>Operación autorizada de almacenamiento de residuos no peligrosos en nuestras instalaciones.</p></div>
+   <div class="paso"><h3>Envío a gestor final</h3><p>El material sale hacia el gestor final para su reciclaje y valorización, cerrando el ciclo.</p></div>
+  </div>
+  <div class="metales">
+   <b>Metales que gestionamos:</b>
+   <span class="metal-chip">Aluminio</span><span class="metal-chip">Cobre</span><span class="metal-chip">Latón</span><span class="metal-chip">Bronce</span><span class="metal-chip">Plomo</span><span class="metal-chip">Inoxidables</span><span class="metal-chip">Hierros</span>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios" id="servicios">
+ <div class="wrap">
+  <span class="kicker" style="color:var(--oxido)">Qué hacemos</span>
+  <h2>Servicios para empresas, talleres e industria</h2>
+  <div class="grid-serv">
+   <div class="serv"><h3>Reciclaje y recuperación de metales</h3><p>Compra y gestión de todo tipo de metales con el rigor de un gestor autorizado y maquinaria especializada.</p><span class="tag">Cádiz · España</span></div>
+   <div class="serv"><h3>Recogida de residuos metálicos</h3><p>Nos desplazamos a tu empresa, taller o fábrica con camiones y grúas pulpo para retirar el material sin que pares tu actividad.</p><span class="tag">Recogida a domicilio</span></div>
+   <div class="serv"><h3>Gestión de residuos industriales</h3><p>Solución integral y documentada para los desechos que genera tu producción, cumpliendo la normativa vigente.</p><span class="tag">Gestor autorizado</span></div>
+   <div class="serv"><h3>Desmantelamiento industrial</h3><p>Desmontamos y separamos los distintos metales de instalaciones y maquinaria, con pago según el material recuperado.</p><span class="tag">Pago por material</span></div>
+   <div class="serv"><h3>Cubas de diferentes capacidades</h3><p>Posicionamos cubas en tus instalaciones para que deposites el residuo metálico cómodamente y las retiramos cuando las necesites.</p><span class="tag">Cubas en planta</span></div>
+   <div class="serv"><h3>Compra de maquinaria industrial</h3><p>Valoramos y compramos maquinaria industrial en desuso como parte de nuestra actividad de recuperación de metales.</p><span class="tag">Valoración directa</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- PLANTA / EMPRESA -->
+<section class="planta" id="planta">
+ <div class="wrap planta-grid">
+  <div>
+   <span class="kicker">La planta de Pelagatos</span>
+   <h2>Una planta de transferencia con dos décadas de oficio</h2>
+   <p>Reciclajes del Sur Bahía S.L. nació en 2004 en Chiclana de la Frontera. Desde entonces trabajamos como planta de transferencia: recibimos residuos no peligrosos de centros y empresas productoras, los almacenamos bajo la operación R-13 y los enviamos al gestor final para su reciclaje y valorización.</p>
+   <p>Somos gestores autorizados por la Consejería de Medio Ambiente de la Junta de Andalucía, con la autorización n.º GRU-350, y año tras año incorporamos maquinaria especializada y personal cualificado para dar un servicio rápido y ágil a nuestros proveedores.</p>
+   <ul>
+    <li>Autorización de gestor de residuos GRU-350</li>
+    <li>Camiones y grúas pulpo propias</li>
+    <li>Trato profesional y cercano, en zona de fácil acceso</li>
+    <li>CIF B-11782109 · Chiclana de la Frontera (Cádiz)</li>
+   </ul>
+  </div>
+  <div class="planta-fotos">
+   <figure>
+    <img src="assets/apoyo-gestion-metales.jpg" alt="Gestión y acopio de metales en las instalaciones de Reciclajes del Sur Bahía" data-photo-asset="true">
+    <figcaption>Gestión de metales en planta</figcaption>
+   </figure>
+   <figure>
+    <img src="assets/apoyo-instalaciones-pelagatos.jpg" alt="Instalaciones de Reciclajes del Sur Bahía en el Polígono Industrial Pelagatos de Chiclana" data-photo-asset="true">
+    <figcaption>Polígono Pelagatos · Chiclana</figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+ <div class="wrap">
+  <div class="contacto-card">
+   <div class="contacto-info">
+    <span class="kicker" style="color:var(--oxido)">Contacto</span>
+    <h2>Trae tu metal o pide una recogida</h2>
+    <div class="c-line"><b>Dirección</b><span>Pol. Ind. Pelagatos, C/ Progreso, 8-B<br>11130 Chiclana de la Frontera (Cádiz)</span></div>
+    <div class="c-line"><b>Teléfonos</b><span><a href="tel:+34956406200">956 40 62 00</a> · <a href="tel:+34600440649">600 44 06 49</a></span></div>
+    <div class="c-line"><b>Email</b><span><a href="mailto:info@recisurbahia.com">info@recisurbahia.com</a></span></div>
+    <div class="contacto-cta">
+     <a class="btn btn-verde" href="tel:+34956406200">Llamar ahora</a>
+     <a class="btn btn-ox" href="mailto:info@recisurbahia.com">Escribir un email</a>
+    </div>
+   </div>
+   <div class="contacto-side">
+    <h3>Horario de atención</h3>
+    <div class="horario">
+     <div><span>Lunes a viernes</span><b>08:00–14:00</b></div>
+     <div><span>Lunes a viernes</span><b>15:30–19:00</b></div>
+     <div><span>Sábados</span><b>08:00–14:00</b></div>
+     <div><span>Domingos</span><b>Cerrado</b></div>
+    </div>
+    <p style="font-size:.88rem;color:#DCE7DD">Visítanos: estamos en una zona de fácil acceso dentro del Polígono Industrial Pelagatos.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <span><b>Reciclajes del Sur Bahía S.L.</b> · CIF B-11782109 · Chiclana de la Frontera (Cádiz)</span>
+  <span>Gestor de residuos autorizado GRU-350 · Junta de Andalucía</span>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var b=document.querySelector('.burger'),m=document.getElementById('menu');
+ if(!b||!m)return;
+ b.addEventListener('click',function(){
+  var open=m.classList.toggle('open');
+  b.setAttribute('aria-expanded',open?'true':'false');
+ });
+ document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'&&m.classList.contains('open')){
+   m.classList.remove('open');b.setAttribute('aria-expanded','false');
+  }
+ });
+ m.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
+ });
+})();
+</script>
+</body>
+</html>
